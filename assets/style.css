@@ -718,6 +718,14 @@ a { color: var(--gold-dark); }
   .dir-hero h1 { font-size: 1.4rem; }
   .content-block { padding: 22px 20px; }
   .panel { padding: 22px 20px; }
+
+  /* Все заголовки, подзаголовки и кнопки по центру */
+  h1, h2, h3, .section-sub, .dash-head .sub { text-align: center; }
+  .btn { display: table; margin-left: auto; margin-right: auto; text-align: center; }
+  .topbar-actions .btn { display: inline-block; margin: 0; }
+  .dir-card-body .btn { align-self: center; }
+  .hero-actions { align-items: center; }
+  .hero-actions .btn { width: auto; }
 }
 
 @media (max-width: 380px) {

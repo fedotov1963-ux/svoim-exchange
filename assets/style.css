@@ -683,6 +683,7 @@ a { color: var(--gold-dark); }
   .sidebar-menu li a.active { border-left-color: transparent; }
   .sidebar-user { display: none; }
   .dash-main { padding: 22px 18px 50px; }
+  .dash-head { text-align: center; }
 }
 
 @media (max-width: 620px) {

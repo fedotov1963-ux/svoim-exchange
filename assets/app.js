@@ -111,7 +111,6 @@
       links.forEach(function (a) {
         a.classList.toggle('active', a.getAttribute('data-panel') === id);
       });
-      try { localStorage.setItem('svoim_panel', id); } catch (err) {}
     }
     links.forEach(function (a) {
       a.addEventListener('click', function (e) {
@@ -121,9 +120,11 @@
         showPanel(id);
       });
     });
-    var saved = 'directions';
-    try { saved = localStorage.getItem('svoim_panel') || 'directions'; } catch (err) {}
-    if (document.getElementById('panel-' + saved)) showPanel(saved);
+    // Панель при загрузке: по якорю в адресе (#profile, #notifications, #support),
+    // иначе по умолчанию — список направлений
+    var hash = location.hash.replace('#', '');
+    var start = (hash && document.getElementById('panel-' + hash)) ? hash : 'directions';
+    showPanel(start);
 
     // Пункт «Поиск»: показывает список направлений и ставит фокус в строку поиска
     var menuSearch = document.getElementById('menu-search');

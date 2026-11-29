@@ -104,6 +104,16 @@
   var panels = document.querySelectorAll('.dash-panel');
   if (panels.length) {
     var links = document.querySelectorAll('.sidebar-menu a[data-panel]');
+    // Заголовки панелей
+    var titles = {
+      directions: ['Список направлений', 'Доступные направления'],
+      profile: ['Профиль', 'Данные вашей заявки'],
+      notifications: ['Уведомления', 'События на площадке'],
+      support: ['Служба поддержки', 'Контакты для вопросов по работе площадки']
+    };
+    var dashTitle = document.getElementById('dash-title');
+    var dashSub = document.getElementById('dash-sub');
+
     function showPanel(id) {
       panels.forEach(function (p) {
         p.style.display = (p.id === 'panel-' + id) ? '' : 'none';
@@ -111,6 +121,10 @@
       links.forEach(function (a) {
         a.classList.toggle('active', a.getAttribute('data-panel') === id);
       });
+      if (titles[id]) {
+        if (dashTitle) dashTitle.textContent = titles[id][0];
+        if (dashSub) dashSub.textContent = titles[id][1];
+      }
     }
     links.forEach(function (a) {
       a.addEventListener('click', function (e) {

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Изготовление волокуш | Список направлений | Храм преподобного Серафима Саровского в Раеве</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<!-- Шапка -->
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-icon">☦</span>
+      <span class="brand-text">
+        <span class="t1">Храм преподобного Серафима Саровского в Раеве</span>
+        <span class="t2">Московская епархия Русской Православной Церкви</span>
+      </span>
+    </a>
+    <div class="topbar-actions">
+      <a class="btn btn-small" href="../index.html">На главную</a>
+    </div>
+  </div>
+</header>
+
+<div class="dash">
+
+  <aside class="sidebar">
+    <ul class="sidebar-menu">
+      <li><a href="../dashboard.html#profile" data-panel="profile"><span class="ico">👤</span> Профиль</a></li>
+      <li><a href="../dashboard.html"><span class="ico">🔍</span> Поиск</a></li>
+      <li><a href="../dashboard.html#notifications" data-panel="notifications"><span class="ico">🔔</span> Уведомления</a></li>
+      <li><a href="../dashboard.html"><span class="ico">📋</span> Список направлений</a></li>
+      <li><a href="../dashboard.html#support" data-panel="support"><span class="ico">🛠</span> Служба поддержки</a></li>
+    </ul>
+    <div class="sidebar-user">
+      <a href="../dashboard.html">← Назад к списку направлений</a>
+    </div>
+  </aside>
+
+  <main class="dash-main">
+
+    <div class="dir-hero" style="margin: 0 -36px 30px; padding: 30px 36px;">
+      <h1>Изготовление волокуш</h1>
+      <p>Переноски-волокуши для эвакуации раненых и транспортировки грузов в зимних условиях: конструкции, материалы, пошаговое изготовление.</p>
+    </div>
+
+    <div class="two-col">
+      <div class="content-block">
+        <h2>Что такое волокуша</h2>
+        <p>Волокуша — переноска на полозьях, которая скользит по снегу. Позволяет вдвоём перемещать раненого или груз там, где недоступен транспорт.</p>
+        <p>Изготавливается из подручных материалов за 1-2 часа: доски, трубы, верёвка, брезент или толстая ткань.</p>
+      </div>
+      <div class="content-block">
+        <h2>Материалы</h2>
+        <ul>
+          <li>Доски 25-30 мм или алюминиевые трубы (полозья)</li>
+          <li>Брус 40×40 мм (поперечины)</li>
+          <li>Верёвка 8-10 мм, стропа</li>
+          <li>Брезент, тентовая ткань или толстая брезентовая лента</li>
+          <li>Саморезы, скобы, молоток, шуруповёрт</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h2>Пошаговое изготовление</h2>
+      <p><b>1. Полозья.</b> Берём две доски длиной 1,8-2 м. Передний конец каждого полоза строгаем или режем под углом, чтобы волокуша не зарывалась в снег.</p>
+      <p><b>2. Каркас.</b> Соединяем полозья тремя поперечинами: у переднего края, посередине и у заднего. Шаг поперечин — около 60 см.</p>
+      <p><b>3. Ложе.</b> Натягиваем ткань между полозьями: либо полотно из брезента, либо ремни-стропы с петлями. Ложе должно прогибаться, а не провисать до земли.</p>
+      <p><b>4. Тяговые ремни.</b> К передней поперечине крепим верёвку-тягу длиной 3-4 м с развилкой на два тягача.</p>
+      <p><b>5. Проверка.</b> Нагружаем мешком 80-100 кг и проверяем ход по снегу: волокуша должна идти ровно, без клевания.</p>
+      <div class="mark">Совет от мастерских: заднюю поперечину делайте шире полозьев на 10-15 см — это стабилизирует волокушу на поворотах. Ушки для рук на боковинах ложа помогают удерживать раненого при спуске.</div>
+    </div>
+
+    <div class="content-block">
+      <h2>Вопросы и обмен опытом</h2>
+      <div id="qa-list">
+        <p class="qa-empty" id="qa-empty">Пока вопросов нет — будьте первым, кто поделится опытом или задаст вопрос.</p>
+      </div>
+      <form id="qa-form" data-key="svoim_qa_volokusha" style="margin-top: 18px;">
+        <div class="field">
+          <label for="qa-name">Ваше имя</label>
+          <input type="text" id="qa-name" placeholder="Имя">
+        </div>
+        <div class="field">
+          <label for="qa-text">Вопрос или опыт</label>
+          <textarea id="qa-text" rows="4" placeholder="Например: как лучше согнуть полозья из трубы без трубогиба?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-small">Опубликовать</button>
+      </form>
+    </div>
+
+  </main>
+</div>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>

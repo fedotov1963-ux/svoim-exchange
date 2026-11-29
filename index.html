@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Храм преподобного Серафима Саровского в Раеве — Обмен опытом по изготовлению принадлежностей для гуманитарной помощи СВОим</title>
+  <meta name="description" content="Закрытая площадка Московской епархии для обмена опытом по изготовлению принадлежностей для гуманитарной помощи СВОим: пошивочная мастерская, волокуши, маскировочные сети.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">☦</span>
+        <span class="brand-text">
+          <span class="t1">Храм преподобного Серафима Саровского в Раеве</span>
+          <span class="t2">Московская епархия Русской Православной Церкви</span>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn btn-small" href="#request">Подать заявку</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero: фотография храма -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-card">
+        <span class="eyebrow">Закрытая площадка прихода</span>
+        <h1>Обмен опытом по изготовлению принадлежностей для гуманитарной помощи СВОим</h1>
+        <p>Здесь приходы и мастерские делятся наработками: как организовать пошив, изготовление волокуш и маскировочных сетей — от выкроек и схем до опыта работы с волонтёрскими группами.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#request">Заполнить форму заявки</a>
+          <a class="btn btn-ghost" href="#about">О проекте</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- О проекте + контакты -->
+  <section class="section" id="about">
+    <div class="wrap grid-2">
+      <div>
+        <div class="about-photo">
+          <img src="assets/hero.jpg" alt="Храм преподобного Серафима Саровского в Раеве">
+        </div>
+      </div>
+      <div class="about-text">
+        <h2>О проекте</h2>
+        <p>Площадка создана при храме преподобного Серафима Саровского в Раеве для церковных приходов, волонтёрских и мастерских групп, которые изготовляют принадлежности для гуманитарной помощи СВОим.</p>
+        <p>Доступ к материалам открыт по заявке: после проверки данных оператором вы получите персональную ссылку для входа в рабочий дашборд со списком направлений.</p>
+        <ul class="contacts-list">
+          <li data-icon="☦">Храм преподобного Серафима Саровского в Раеве<br>Московская епархия Русской Православной Церкви</li>
+          <li data-icon="📍">Москва, проезд Шокальского, д. 48</li>
+          <li data-icon="📞">Телефон: 8-499-476-99-87</li>
+          <li data-icon="🕗">Ежедневно с 7:40 до 19:00</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Как это работает -->
+  <section class="section section-alt">
+    <div class="wrap">
+      <h2 class="section-title">Как получить доступ</h2>
+      <div class="gold-rule"></div>
+      <p class="section-sub">Три простых шага — и вы в рабочем пространстве направлений.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Заполните заявку</h3>
+          <p>Укажите церковный сан, имя, приход и адрес электронной почты в форме ниже.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Проверка оператором</h3>
+          <p>Оператор проверяет данные заявки и готовит для вас ссылку для входа.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Получите ссылку</h3>
+          <p>Ссылка приходит на указанный e-mail. Переходите по ней — и работайте со списком направлений.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Форма заявки -->
+  <section class="section" id="request">
+    <div class="wrap">
+      <h2 class="section-title">Форма заявки на доступ</h2>
+      <div class="gold-rule"></div>
+      <p class="section-sub">Заполните все поля. После проверки оператором вы получите ссылку для входа на указанный e-mail.</p>
+      <div style="max-width: 640px; margin: 0 auto;">
+        <div class="form-card">
+          <h2>Заявка на доступ</h2>
+          <p class="form-note">Поля, отмеченные <span class="req">*</span>, обязательны.</p>
+          <div class="form-error" id="form-error"></div>
+          <form id="request-form" novalidate>
+            <div class="field">
+              <label for="f-rank">1. Церковный сан <span class="req">*</span></label>
+              <select id="f-rank" required>
+                <option value="">— выберите сан —</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-name">2. Имя <span class="req">*</span></label>
+              <input type="text" id="f-name" placeholder="Например: Алексей" required>
+            </div>
+            <div class="field">
+              <label for="f-parish">3. Церковный приход, который вы представляете <span class="req">*</span></label>
+              <input type="text" id="f-parish" placeholder="Например: храм свт. Николая в Кленниках" required>
+              <div class="hint">Укажите полное название прихода и город.</div>
+            </div>
+            <div class="field">
+              <label for="f-email">4. Адрес электронной почты <span class="req">*</span></label>
+              <input type="email" id="f-email" placeholder="example@mail.ru" required>
+              <div class="hint">На этот адрес придёт ссылка для входа после проверки.</div>
+            </div>
+            <button type="submit" class="btn" style="width:100%;">Отправить заявку</button>
+          </form>
+          <div class="form-success" id="form-success">
+            <div class="big-icon">🕊</div>
+            <h3>Заявка принята</h3>
+            <p>Спасибо! После проверки данных оператором вам на e-mail будет отправлена персональная ссылка для входа на сайт.</p>
+            <a class="btn" href="dashboard.html">Войти по ссылке (демо)</a>
+            <p class="demo-note">Демо-версия: в боевой версии ссылку выдаёт оператор после проверки заявки, а не открытая кнопка.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h4>Храм преподобного Серафима Саровского в Раеве</h4>
+          <p>Московская епархия Русской Православной Церкви.<br>Площадка обмена опытом по изготовлению принадлежностей для гуманитарной помощи СВОим.</p>
+        </div>
+        <div>
+          <h4>Направления</h4>
+          <ul>
+            <li>Пошивочная мастерская</li>
+            <li>Изготовление волокуш</li>
+            <li>Изготовление маскировочных сетей</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li>Москва, проезд Шокальского, д. 48</li>
+            <li>Телефон: 8-499-476-99-87</li>
+            <li><a href="#request">Подать заявку на доступ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span class="year-now"></span> Храм преподобного Серафима Саровского в Раеве</span>
+        <span>Демо-версия площадки</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

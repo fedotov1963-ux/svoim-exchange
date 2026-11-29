@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дашборд — Список направлений | Храм преподобного Серафима Саровского в Раеве</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- Шапка -->
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-icon">☦</span>
+      <span class="brand-text">
+        <span class="t1">Храм преподобного Серафима Саровского в Раеве</span>
+        <span class="t2">Московская епархия Русской Православной Церкви</span>
+      </span>
+    </a>
+    <div class="topbar-actions">
+      <a class="btn btn-small" href="index.html">На главную</a>
+    </div>
+  </div>
+</header>
+
+<div class="dash">
+
+  <!-- Левая панель -->
+  <aside class="sidebar">
+    <ul class="sidebar-menu">
+      <li><a href="#" data-panel="profile"><span class="ico">👤</span> Профиль</a></li>
+      <li><a href="#" id="menu-search"><span class="ico">🔍</span> Поиск</a></li>
+      <li><a href="#" data-panel="notifications"><span class="ico">🔔</span> Уведомления <span class="badge">2</span></a></li>
+      <li><a href="dashboard.html" data-panel="directions"><span class="ico">📋</span> Список направлений</a></li>
+      <li><a href="#" data-panel="support"><span class="ico">🛠</span> Служба поддержки</a></li>
+    </ul>
+    <div class="sidebar-user">
+      <div class="name" id="sb-name">Гость (демо)</div>
+      <div class="rank" id="sb-rank">вход по ссылке</div>
+      <a href="index.html">← Выйти на главную</a>
+    </div>
+  </aside>
+
+  <!-- Основная область -->
+  <main class="dash-main">
+
+    <div class="dash-head">
+      <h1>Список направлений</h1>
+      <p class="sub">Доступные направления</p>
+    </div>
+
+    <!-- Панель: Список направлений -->
+    <div class="dash-panel" id="panel-directions">
+      <div class="dash-search-row">
+        <input type="text" id="dir-search" placeholder="Поиск по направлениям...">
+      </div>
+      <div class="dir-grid">
+        <div class="dir-card">
+          <div class="dir-card-img"><img src="assets/dir-sewing.jpg" alt="Пошивочная мастерская"></div>
+          <div class="dir-card-body">
+            <h3>Пошивочная мастерская</h3>
+            <p>Организация пошива: спальники, подсумки, накидки, теплые вещи. Выкройки, ткани, оборудование, опыт приходских мастерских.</p>
+            <a class="btn btn-small" href="directions/sewing.html">Перейти к направлению</a>
+          </div>
+        </div>
+        <div class="dir-card">
+          <div class="dir-card-img"><img src="assets/dir-volokusha.jpg" alt="Изготовление волокуш"></div>
+          <div class="dir-card-body">
+            <h3>Изготовление волокуш</h3>
+            <p>Переноски-волокуши для эвакуации раненых в зимних условиях. Конструкции, материалы, пошаговые схемы изготовления.</p>
+            <a class="btn btn-small" href="directions/volokusha.html">Перейти к направлению</a>
+          </div>
+        </div>
+        <div class="dir-card">
+          <div class="dir-card-img"><img src="assets/dir-masks.jpg" alt="Изготовление маскировочных сетей"></div>
+          <div class="dir-card-body">
+            <h3>Изготовление маскировочных сетей</h3>
+            <p>Маскировочные сети различного назначения. Расчёт ячеек, базовые узлы, каркас, окраска и примеры готовых сетей.</p>
+            <a class="btn btn-small" href="directions/masks.html">Перейти к направлению</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Панель: Профиль -->
+    <div class="dash-panel" id="panel-profile" style="display:none;">
+      <div class="panel">
+        <h2>Профиль</h2>
+        <table id="profile-table">
+          <tr><td>Церковный сан</td><td data-field="rank">—</td></tr>
+          <tr><td>Имя</td><td data-field="name">—</td></tr>
+          <tr><td>Приход</td><td data-field="parish">—</td></tr>
+          <tr><td>E-mail</td><td data-field="email">—</td></tr>
+          <tr><td>Дата заявки</td><td data-field="date">—</td></tr>
+          <tr><td>Статус доступа</td><td>Активен</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- Панель: Уведомления -->
+    <div class="dash-panel" id="panel-notifications" style="display:none;">
+      <div class="panel">
+        <h2>Уведомления</h2>
+        <div class="notif-item">
+          <span class="n-ico">✅</span>
+          <div>Заявка на доступ одобрена оператором.<time>сегодня</time></div>
+        </div>
+        <div class="notif-item">
+          <span class="n-ico">📋</span>
+          <div>В направлении «Пошивочная мастерская» появились новые материалы.<time>вчера</time></div>
+        </div>
+        <div class="notif-item">
+          <span class="n-ico">💬</span>
+          <div>Новый ответ в обсуждении «Изготовление волокуш».<time>2 дня назад</time></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Панель: Служба поддержки -->
+    <div class="dash-panel" id="panel-support" style="display:none;">
+      <div class="panel">
+        <h2>Служба поддержки</h2>
+        <p style="color: var(--ink-soft); margin-bottom: 16px;">Вопросы по работе площадки, доступу и материалам:</p>
+        <table>
+          <tr><td>Телефон храма</td><td>8-499-476-99-87</td></tr>
+          <tr><td>Адрес</td><td>Москва, проезд Шокальского, д. 48</td></tr>
+          <tr><td>Время работы</td><td>Ежедневно с 7:40 до 19:00</td></tr>
+        </table>
+        <div class="mark">Напишите вопрос на e-mail храма или позвоните — оператор ответит в рабочее время.</div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

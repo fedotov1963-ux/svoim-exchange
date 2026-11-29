@@ -153,6 +153,7 @@ a { color: var(--gold-dark); }
   padding: 38px 42px;
   box-shadow: var(--shadow);
   border-top: 5px solid var(--gold);
+  text-align: center;
 }
 
 .eyebrow {
@@ -174,7 +175,7 @@ a { color: var(--gold-dark); }
 
 .hero-card p { color: var(--ink-soft); margin-bottom: 22px; }
 
-.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 
 /* ---------- Секции ---------- */
 
@@ -220,6 +221,8 @@ a { color: var(--gold-dark); }
   border: 6px solid var(--white);
 }
 
+.about-text { text-align: center; }
+
 .about-text h2 {
   font-family: var(--font-head);
   font-size: 1.6rem;
@@ -231,16 +234,16 @@ a { color: var(--gold-dark); }
 .contacts-list { list-style: none; margin-top: 18px; }
 
 .contacts-list li {
-  padding: 10px 0 10px 34px;
+  padding: 10px 0;
   position: relative;
   border-bottom: 1px dashed var(--line);
+  text-align: center;
 }
 
 .contacts-list li::before {
   content: attr(data-icon);
-  position: absolute;
-  left: 4px;
-  top: 9px;
+  display: inline-block;
+  margin-right: 8px;
   font-size: 1.05rem;
 }
 
@@ -252,6 +255,7 @@ a { color: var(--gold-dark); }
   padding: 34px 36px;
   box-shadow: var(--shadow);
   border-top: 5px solid var(--gold);
+  text-align: center;
 }
 
 .form-card h2 {

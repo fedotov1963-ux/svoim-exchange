@@ -43,6 +43,7 @@
         name: document.getElementById('f-name').value.trim(),
         parish: document.getElementById('f-parish').value.trim(),
         email: document.getElementById('f-email').value.trim(),
+        phone: document.getElementById('f-phone').value.trim(),
         date: new Date().toLocaleString('ru-RU')
       };
 
@@ -51,6 +52,8 @@
       if (data.name.length < 2) problems.push('укажите имя');
       if (data.parish.length < 3) problems.push('укажите приход');
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) problems.push('укажите корректный e-mail');
+      var phoneDigits = data.phone.replace(/\D/g, '');
+      if (!/^[+\d][\d\s()\-]*$/.test(data.phone) || phoneDigits.length < 10) problems.push('укажите корректный номер телефона');
 
       if (problems.length) {
         errorBox.textContent = 'Пожалуйста, ' + problems.join(', ') + '.';

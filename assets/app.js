@@ -114,10 +114,13 @@
     }
     links.forEach(function (a) {
       a.addEventListener('click', function (e) {
-        var id = a.getAttribute('data-panel');
-        if (id === 'directions') return; // обычная ссылка на dashboard.html
+        // Все пункты меню переключают панель без перезагрузки страницы;
+        // у ссылок есть реальный href для случая без JavaScript
         e.preventDefault();
-        showPanel(id);
+        showPanel(a.getAttribute('data-panel'));
+        try { history.replaceState(null, '', a.getAttribute('href')); } catch (err) {}
+        var head = document.querySelector('.dash-main');
+        if (head) head.scrollIntoView({ block: 'start' });
       });
     });
     // Панель при загрузке: по якорю в адресе (#profile, #notifications, #support),

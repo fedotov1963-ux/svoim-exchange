@@ -201,6 +201,56 @@
     loadQA();
   }
 
+  /* ---------- 4.5 Лайтбокс: увеличение фото по клику ---------- */
+
+  var zoomImgs = document.querySelectorAll('.photo-card img, .about-photo img');
+  if (zoomImgs.length) {
+    var lb = document.createElement('div');
+    lb.className = 'lightbox';
+    lb.innerHTML = '<button class="lb-close" aria-label="Закрыть">×</button><img src="" alt=""><div class="lb-cap"></div>';
+    document.body.appendChild(lb);
+    var lbImg = lb.querySelector('img');
+    var lbCap = lb.querySelector('.lb-cap');
+
+    function openLB(src, cap) {
+      lbImg.src = src;
+      lbImg.alt = cap || '';
+      lbCap.textContent = cap || '';
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLB() {
+      lb.classList.remove('open');
+      lbImg.src = '';
+      document.body.style.overflow = '';
+    }
+
+    zoomImgs.forEach(function (img) {
+      img.classList.add('zoomable');
+      img.addEventListener('click', function () {
+        // подпись: текст карточки под фото
+        var card = img.closest('.photo-card');
+        var cap = '';
+        if (card) {
+          var capEl = card.querySelector('.cap');
+          if (capEl) {
+            var b = capEl.querySelector('b');
+            var bText = b ? b.textContent.trim() : '';
+            var rest = capEl.textContent.replace(bText, '').trim();
+            cap = (bText + (rest ? ' — ' + rest : '')).trim();
+          }
+        }
+        openLB(img.src, cap);
+      });
+    });
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb || e.target.classList.contains('lb-close')) closeLB();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && lb.classList.contains('open')) closeLB();
+    });
+  }
+
   /* ---------- 5. Год в подвале ---------- */
 
   document.querySelectorAll('.year-now').forEach(function (el) {

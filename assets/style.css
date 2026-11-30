@@ -841,6 +841,64 @@ a { color: var(--gold-dark); }
 
 .spec-block .spec-cap { font-size: .9rem; color: var(--ink-soft); }
 
+/* Лайтбокс: увеличение фото по клику */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(20, 26, 40, .92);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  cursor: zoom-out;
+}
+
+.lightbox.open { display: flex; }
+
+.lightbox img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .5);
+  background: var(--white);
+  cursor: default;
+}
+
+.lightbox .lb-close {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid rgba(247, 242, 231, .7);
+  background: transparent;
+  color: var(--cream);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.lightbox .lb-close:hover { background: rgba(247, 242, 231, .15); }
+
+.lightbox .lb-cap {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: var(--cream);
+  font-size: 1rem;
+  padding: 0 60px;
+}
+
+/* Курсор-лупа над увеличиваемыми фото */
+.zoomable { cursor: zoom-in; }
+
 /* Вопросы и обсуждение */
 
 .qa-item {

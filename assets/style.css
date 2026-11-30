@@ -426,6 +426,10 @@ a { color: var(--gold-dark); }
   min-height: calc(100vh - 70px);
 }
 
+/* Колонки сетки разрешено сжимать — иначе широкий контент (таблицы)
+   раздувает колонку и даёт горизонтальный скролл страницы */
+.dash > * { min-width: 0; }
+
 /* Сайдбар */
 
 .sidebar {
@@ -778,6 +782,64 @@ a { color: var(--gold-dark); }
   background: var(--white);
   border-radius: 8px;
 }
+
+/* Таблица технических требований (в ширину) */
+
+.spec-table-wrap { overflow-x: auto; }
+
+.spec-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: .95rem;
+}
+
+.spec-table th {
+  background: var(--ink);
+  color: var(--cream);
+  font-family: var(--font-head);
+  font-weight: 600;
+  padding: 13px 16px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.spec-table td {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--cream-dark);
+  vertical-align: top;
+}
+
+.spec-table tbody tr:nth-child(even) td { background: var(--cream); }
+
+.spec-table td:first-child { font-weight: 700; }
+
+/* Крупные блоки-плашки: размер + подпись */
+
+.spec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+  gap: 18px;
+  margin: 14px 0 6px;
+}
+
+.spec-block {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--gold);
+  border-radius: 10px;
+  padding: 22px 16px 18px;
+  text-align: center;
+}
+
+.spec-block .spec-val {
+  font-family: var(--font-head);
+  font-size: 1.75rem;
+  line-height: 1.15;
+  margin-bottom: 8px;
+}
+
+.spec-block .spec-cap { font-size: .9rem; color: var(--ink-soft); }
 
 /* Вопросы и обсуждение */
 

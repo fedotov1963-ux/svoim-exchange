@@ -240,7 +240,7 @@
             cap = (bText + (rest ? ' — ' + rest : '')).trim();
           }
         }
-        openLB(img.src, cap);
+        openLB(img.currentSrc || img.src, cap);
       });
     });
     lb.addEventListener('click', function (e) {

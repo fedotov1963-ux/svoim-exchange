@@ -917,9 +917,18 @@ a { color: var(--gold-dark); }
 
 .qa-empty { color: #8a8368; font-style: italic; font-size: .92rem; }
 
+/* Два блока списков рядом: общие указания + комментарии */
+.duo-grid { display: grid; grid-template-columns: 1fr 1.35fr; gap: 24px; align-items: stretch; }
+.duo-grid .content-block { height: 100%; }
+
+/* Карточка на всю ширину сетки (тройное фото) */
+.photo-grid .photo-card.full { grid-column: 1 / -1; }
+.photo-card.full .multi img { height: 250px; }
+
 /* ---------- Адаптив ---------- */
 
 @media (max-width: 960px) {
+  .duo-grid { grid-template-columns: 1fr; }
   .dir-grid { grid-template-columns: 1fr 1fr; }
   .grid-2 { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; }

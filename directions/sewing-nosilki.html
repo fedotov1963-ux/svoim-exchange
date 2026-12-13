@@ -326,6 +326,26 @@
       padding-left: 4px;
     }
 
+    @media (min-width: 821px) {
+      .pptx-stage-card {
+        display: grid;
+        grid-template-columns: 330px 1fr;
+        column-gap: 26px;
+      }
+
+      .pptx-stage-card > .pptx-photos {
+        grid-column: 1;
+        grid-row: 1 / span 10;
+        margin-top: 0;
+        align-self: start;
+        grid-template-columns: 1fr;
+      }
+
+      .pptx-stage-card > *:not(.pptx-photos) {
+        grid-column: 2;
+      }
+    }
+
     @media (max-width: 960px) {
       .pptx-intro-grid,
       .pptx-note-grid {

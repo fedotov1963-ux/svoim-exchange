@@ -4,14 +4,389 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Инструкция по пошиву тактических носилок | Пошивочная мастерская | Храм преподобного Серафима Саровского в Раеве</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Пошаговая технологическая карта пошива тактических носилок: требования к материалам, нарезка строп, 11 этапов, чертежи и комментарии.">
   <link rel="stylesheet" href="../assets/style.css">
-</head>
-<body>
+  <style>
+    body.instruction-page {
+      font-family: Arial, 'Segoe UI', sans-serif;
+    }
 
-<!-- Шапка -->
+    body.instruction-page .topbar {
+      background: #3A4835;
+    }
+
+    body.instruction-page .brand-icon {
+      background: #CDD4C6;
+      color: #3A4835;
+    }
+
+    body.instruction-page .brand-text .t2 {
+      color: #DCE4D7;
+    }
+
+    body.instruction-page .btn {
+      border-color: #CDD4C6;
+      background: #CDD4C6;
+      color: #21251F;
+    }
+
+    body.instruction-page .btn:hover {
+      background: transparent;
+      color: #CDD4C6;
+    }
+
+    body.instruction-page .sidebar {
+      background: #333F2F;
+    }
+
+    body.instruction-page .sidebar-menu li a,
+    body.instruction-page .sidebar-sub a {
+      color: #DDE5D8;
+    }
+
+    body.instruction-page .sidebar-menu li a:hover,
+    body.instruction-page .sidebar-sub a:hover {
+      background: rgba(255, 255, 255, .07);
+      color: #FFFFFF;
+    }
+
+    body.instruction-page .sidebar-menu li a.active,
+    body.instruction-page .sidebar-sub a.active {
+      background: rgba(205, 212, 198, .16);
+      color: #F5F6F2;
+      border-left-color: #CDD4C6;
+    }
+
+    body.instruction-page .sidebar-sub-title,
+    body.instruction-page .sidebar-user .rank {
+      color: #BFCBBB;
+    }
+
+    body.instruction-page .sidebar-user a {
+      color: #E4EBDF;
+    }
+
+    body.instruction-page .dash-main {
+      background: #F5F6F2;
+      color: #21251F;
+      font-family: Arial, 'Segoe UI', sans-serif;
+      padding: 0 36px 60px;
+    }
+
+    .pptx-hero {
+      margin: 0 -36px 30px;
+      padding: 28px 36px;
+      background: #3A4835;
+      color: #FFFFFF;
+      text-align: center;
+    }
+
+    .pptx-hero h1 {
+      font-family: Arial, 'Segoe UI', sans-serif;
+      font-size: 1.65rem;
+      line-height: 1.25;
+      margin: 0 0 8px;
+      color: #FFFFFF;
+    }
+
+    .pptx-hero p {
+      max-width: 860px;
+      margin: 0 auto;
+      color: #DCE4D7;
+      font-size: .95rem;
+      line-height: 1.55;
+    }
+
+    .pptx-scope {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .pptx-section {
+      margin-bottom: 30px;
+    }
+
+    .pptx-section-head {
+      background: #3A4835;
+      color: #FFFFFF;
+      border-radius: 8px;
+      padding: 14px 20px;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+
+    .pptx-section-head h2 {
+      font-family: Arial, 'Segoe UI', sans-serif;
+      font-size: 1.2rem;
+      line-height: 1.3;
+      margin: 0;
+      color: #FFFFFF;
+    }
+
+    .pptx-card {
+      background: #FFFFFF;
+      border: 1px solid #CDD4C6;
+      border-radius: 10px;
+      box-shadow: 0 7px 18px rgba(58, 72, 53, .08);
+      padding: 24px;
+    }
+
+    .pptx-card-title {
+      font-family: Arial, 'Segoe UI', sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.35;
+      color: #3A4835;
+      text-align: center;
+      margin: 0 0 16px;
+    }
+
+    .pptx-intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      margin-bottom: 30px;
+    }
+
+    .pptx-subhead {
+      font-size: .95rem;
+      font-weight: 700;
+      color: #3A4835;
+      margin: 16px 0 8px;
+    }
+
+    .pptx-subhead:first-of-type {
+      margin-top: 0;
+    }
+
+    .pptx-list,
+    .pptx-check-list,
+    .pptx-size-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      color: #21251F;
+      font-size: .95rem;
+      line-height: 1.55;
+    }
+
+    .pptx-list li,
+    .pptx-check-list li,
+    .pptx-size-list li {
+      position: relative;
+      padding-left: 22px;
+      margin-bottom: 8px;
+    }
+
+    .pptx-list li::before,
+    .pptx-size-list li::before {
+      content: '•';
+      position: absolute;
+      left: 5px;
+      color: #3A4835;
+      font-weight: 700;
+    }
+
+    .pptx-check-list li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #3A4835;
+      font-weight: 700;
+    }
+
+    .pptx-plain-line {
+      margin: 7px 0;
+      font-size: .95rem;
+      line-height: 1.5;
+    }
+
+    .pptx-divider {
+      height: 1px;
+      background: #E2E7DE;
+      margin: 15px 0;
+    }
+
+    .pptx-stage-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .pptx-stage-card {
+      padding: 22px 24px;
+    }
+
+    .pptx-stage-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .pptx-stage-no {
+      flex: 0 0 auto;
+      width: 34px;
+      height: 34px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #3A4835;
+      color: #FFFFFF;
+      border-radius: 7px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .pptx-stage-head h3 {
+      font-family: Arial, 'Segoe UI', sans-serif;
+      font-size: 1rem;
+      line-height: 1.4;
+      color: #3A4835;
+      margin: 5px 0 0;
+    }
+
+    .pptx-photos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .pptx-photo.photo-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E7DE;
+      border-radius: 8px;
+      box-shadow: none;
+      overflow: hidden;
+    }
+
+    .pptx-photo .ph {
+      background: #FFFFFF;
+    }
+
+    .pptx-photo .ph img {
+      width: 100%;
+      height: 225px;
+      object-fit: contain;
+      background: #FFFFFF;
+    }
+
+    .pptx-blueprint-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+      gap: 20px;
+    }
+
+    .pptx-blueprint.photo-card {
+      border: 1px solid #CDD4C6;
+      border-radius: 10px;
+      box-shadow: 0 7px 18px rgba(58, 72, 53, .08);
+      background: #FFFFFF;
+    }
+
+    .pptx-blueprint .ph {
+      padding: 12px 12px 4px;
+      background: #FFFFFF;
+    }
+
+    .pptx-blueprint .ph img {
+      width: 100%;
+      height: 255px;
+      object-fit: contain;
+      background: #F5F6F2;
+      border: 1px solid #E2E7DE;
+      border-radius: 7px;
+    }
+
+    .pptx-blueprint .cap {
+      border-top: none;
+      padding-top: 10px;
+      color: #3A4835;
+      font-weight: 700;
+      font-size: .93rem;
+    }
+
+    .pptx-note-grid {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .pptx-numbered {
+      margin: 0;
+      padding-left: 22px;
+      color: #21251F;
+      font-size: .95rem;
+      line-height: 1.55;
+    }
+
+    .pptx-numbered li {
+      margin-bottom: 9px;
+      padding-left: 4px;
+    }
+
+    @media (max-width: 960px) {
+      .pptx-intro-grid,
+      .pptx-note-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 820px) {
+      body.instruction-page .dash-main {
+        padding: 0 18px 45px;
+      }
+
+      .pptx-hero {
+        margin: 0 -18px 24px;
+        padding: 25px 18px;
+      }
+
+      .pptx-hero h1 {
+        font-size: 1.35rem;
+      }
+
+      .pptx-hero p {
+        font-size: .9rem;
+      }
+
+      .pptx-card {
+        padding: 20px 18px;
+      }
+
+      .pptx-photo .ph img,
+      .pptx-blueprint .ph img {
+        height: auto;
+      }
+
+      .pptx-photos,
+      .pptx-blueprint-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .pptx-section-head {
+        padding: 13px 14px;
+      }
+
+      .pptx-section-head h2 {
+        font-size: 1.05rem;
+      }
+
+      .pptx-stage-head {
+        align-items: center;
+      }
+
+      .pptx-stage-head h3 {
+        font-size: .96rem;
+      }
+    }
+  </style>
+</head>
+<body class="instruction-page">
+
 <header class="topbar">
   <div class="wrap topbar-inner">
     <a class="brand" href="../index.html">
@@ -51,234 +426,336 @@
 
   <main class="dash-main">
 
-    <div class="dir-hero dir-hero-full">
-      <h1>Шьём для СВОих: тактические носилки</h1>
-      <p>Инструкция по пошиву тактических (эвакуационных) носилок. Тактические (мягкие) носилки разработаны для своевременной эвакуации раненых в условиях боевых действий и мирных жителей, находящихся в зоне спецоперации.</p>
+    <div class="pptx-hero">
+      <h1>Инструкция по пошиву тактических (эвакуационных) носилок</h1>
+      <p>Тактические (мягкие) носилки разработаны для своевременной эвакуации раненых в условиях боевых действий и мирных жителей, находящихся в зоне спецоперации.</p>
     </div>
 
-    <div class="content-block">
-      <h2>Технические требования к материалам</h2>
-      <div class="spec-table-wrap">
-        <table class="spec-table">
-          <thead>
-            <tr>
-              <th>Материал</th>
-              <th>Разрывная нагрузка</th>
-              <th>Ширина</th>
-              <th>Плотность</th>
-              <th>Цвет</th>
-              <th>Расход</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td data-label="Материал">Ткань Oxford 600D PVC</td>
-              <td data-label="Разрывная нагрузка">250–275 кг</td>
-              <td data-label="Ширина">150 см</td>
-              <td data-label="Плотность">—</td>
-              <td data-label="Цвет">хаки, олива</td>
-              <td data-label="Расход">рулон 50 м</td>
-            </tr>
-            <tr>
-              <td data-label="">Стропа эвакуационная (ременная лента)</td>
-              <td data-label="Разрывная нагрузка">250–275 кг</td>
-              <td data-label="Ширина">50 мм</td>
-              <td data-label="Плотность">24 гр/м</td>
-              <td data-label="Цвет">чёрный</td>
-              <td data-label="Расход">50 м</td>
-            </tr>
-            <tr>
-              <td data-label="">Стропа страховочная (ременная лента)</td>
-              <td data-label="Разрывная нагрузка">250–275 кг</td>
-              <td data-label="Ширина">25 мм</td>
-              <td data-label="Плотность">17 гр/м</td>
-              <td data-label="Цвет">чёрный</td>
-              <td data-label="Расход">50 м</td>
-            </tr>
-            <tr>
-              <td data-label="">Нитки армированные</td>
-              <td data-label="Расход" colspan="5">по потребности</td>
-            </tr>
-            <tr>
-              <td data-label="">Фастексы</td>
-              <td data-label="Расход" colspan="5">по потребности</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+    <div class="pptx-scope">
 
-    <div class="content-block">
-      <h2>Нарезка стропы по размерам (с оплавлением края)</h2>
-      <div class="spec-grid">
-        <div class="spec-block">
-          <div class="spec-val">2,12 м</div>
-          <div class="spec-cap">Усилители</div>
-        </div>
-        <div class="spec-block">
-          <div class="spec-val">1,40 м</div>
-          <div class="spec-cap">Тяговая</div>
-        </div>
-        <div class="spec-block">
-          <div class="spec-val">2,20 м</div>
-          <div class="spec-cap">Страховка</div>
-        </div>
+      <div class="pptx-intro-grid">
+        <section class="pptx-card">
+          <h2 class="pptx-card-title">Технические требования к составляющим изделия</h2>
+
+          <h3 class="pptx-subhead">Ткань Oxford 600D PVC</h3>
+          <ul class="pptx-list">
+            <li>Разрывная нагрузка - 250-275 кг.</li>
+            <li>Ширина - 150 см.</li>
+            <li>Цвет - хаки, олива.</li>
+            <li>Расход - рулон 50 м.</li>
+          </ul>
+
+          <h3 class="pptx-subhead">Лента-стропа эвакуационная</h3>
+          <ul class="pptx-list">
+            <li>Ширина - 50 мм.</li>
+            <li>Плотность - 24 г/м.</li>
+            <li>Разрывная нагрузка - 250-275 кг.</li>
+            <li>Цвет - чёрный.</li>
+            <li>Расход - 50 м.</li>
+          </ul>
+
+          <h3 class="pptx-subhead">Лента-стропа страховочная</h3>
+          <ul class="pptx-list">
+            <li>Ширина - 25 мм.</li>
+            <li>Плотность - 17 г/м.</li>
+            <li>Разрывная нагрузка - 250-275 кг.</li>
+            <li>Цвет - чёрный.</li>
+            <li>Расход - 50 м.</li>
+          </ul>
+
+          <div class="pptx-divider"></div>
+          <p class="pptx-plain-line"><b>Нитки</b> - армированные.</p>
+          <p class="pptx-plain-line"><b>Фастексы</b> - трезубцы 25 мм (ацеталь РОМ).</p>
+        </section>
+
+        <section class="pptx-card">
+          <h2 class="pptx-card-title">Нарезка стропы по размерам (с оплавлением края)</h2>
+          <ul class="pptx-check-list">
+            <li>Усилители - 2,12 м.</li>
+            <li>Тяговая - 1,40 м.</li>
+            <li>Страховка - 2,20 м.</li>
+          </ul>
+
+          <div class="pptx-divider"></div>
+          <h3 class="pptx-subhead">Для одних носилок понадобится</h3>
+          <ul class="pptx-check-list">
+            <li>1 лента-стропа - 6,82 м (продольная с маленькими ручками).</li>
+            <li>1 лента-стропа - 9,10 м (продольная с большими ручками).</li>
+            <li>3 ленты-стропы по 2,20 м (поперечные страховки).</li>
+            <li>1 лента-стропа по 1,40 м (тяговая с ручкой).</li>
+          </ul>
+        </section>
       </div>
 
-      <h3>Для одних носилок понадобится</h3>
-      <div class="spec-grid">
-        <div class="spec-block">
-          <div class="spec-val">6,82 м</div>
-          <div class="spec-cap">1 лента-стропа — продольная с маленькими ручками</div>
+      <section class="pptx-section">
+        <header class="pptx-section-head">
+          <h2>Пошаговая технологическая карта пошива тактических носилок</h2>
+        </header>
+
+        <div class="pptx-stage-list">
+
+          <article class="pptx-card pptx-stage-card">
+            <div class="pptx-stage-head">
+              <span class="pptx-stage-no">1</span>
+              <h3>Раскрой и разметка основной детали</h3>
+            </div>
+            <ul class="pptx-list">
+              <li>Выкроить полотно из ткани Oxford 600D PVC (разрывная нагрузка 250-275 кг, цвет хаки или олива) размером 75 × 200 см.</li>
+              <li>Срезать 4 уголка размером 18 × 22,5 см (для симметрии и лучшей фиксации головы и ног; ширина торцов 35 см, боковых сторон 150 см).</li>
+              <li>Выкроить из основной ткани 4 полоски размером 5 × 45 см (усилители для больших ручек) и деталь для кармана.</li>
+              <li>Нанести мелом разметку под стропы согласно чертежу (точность расположения элементов ±1 см).</li>
+            </ul>
+            <div class="pptx-photos">
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-02-img-01.jpg" alt="Этап 1 - раскрой ткани и срезанные уголки" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pptx-card pptx-stage-card">
+            <div class="pptx-stage-head">
+              <span class="pptx-stage-no">2</span>
+              <h3>Заготовка строп и оплавление краёв</h3>
+            </div>
+            <p>Нарезать чёрную ременную ленту (разрывная нагрузка 250-275 кг) и оплавить все края от осыпания:</p>
+            <ul class="pptx-list">
+              <li>Стропа 50 мм (плотность 24 г/м) - 1 шт. × 6,82 м (для малых ручек).</li>
+              <li>Стропа 50 мм (плотность 24 г/м) - 1 шт. × 9,10 м (для больших наплечных ручек).</li>
+              <li>Стропа 50 мм - 2 шт. × 2,12 м (на чертеже 225 см - усилители боковой кромки).</li>
+              <li>Стропа 50 мм - 1 шт. × 1,40 м (на чертеже 150 см - тяговая стропа).</li>
+              <li>Стропа 25 мм (плотность 17 г/м) - 3 шт. × 2,20 м (поперечные страховки); вдеть фастексы («гнёзда» в 15 см от края, одинаковые части - с одной стороны).</li>
+            </ul>
+          </article>
+
+          <article class="pptx-card pptx-stage-card">
+            <div class="pptx-stage-head">
+              <span class="pptx-stage-no">3</span>
+              <h3>Намётка (прикалывание) стропы с малыми ручками</h3>
+            </div>
+            <p>Разложить и приколоть булавками к полотну продольную стропу длиной 6,82 м (ширина 50 мм) по разметке с перекрещиванием, формируя 6 боковых петель («маленьких ручек») длиной по 35 см.</p>
+            <div class="pptx-photos">
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-02-img-02.jpg" alt="Этап 3 - приколота продольная стропа с малыми ручками" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pptx-card pptx-stage-card">
+            <div class="pptx-stage-head">
+              <span class="pptx-stage-no">4</span>
+              <h3>Притачивание стропы с малыми ручками</h3>
+            </div>
+            <p>Пришить продольную стропу армированными нитками в три строчки (шаг стежка 5 мм), закруглив «маленькие ручки» (по 35 см) на лицевую сторону.</p>
+            <div class="pptx-photos">
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-03-img-01.jpg" alt="Этап 4 - строчки на продольной стропе" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pptx-card pptx-stage-card">
+            <div class="pptx-stage-head">
+              <span class="pptx-stage-no">5</span>
+              <h3>Намётка (прикалывание) стропы с большими ручками</h3>
+            </div>
+            <p>Приколоть булавками продольную стропу длиной 9,10 м (ширина 50 мм) по разметке поверх полотна, формируя 4 большие наплечные петли длиной по 110 см.</p>
+            <div class="pptx-photos">
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-03-img-02.jpg" alt="Этап 5 - приколота продольная стропа с большими ручками" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pptx-card pptx-stage-card">
+            <div class="pptx-stage-head">
+              <span class="pptx-stage-no">6</span>
+              <h3>Притачивание и усиление больших ручек</h3>
+            </div>
+            <ul class="pptx-list">
+              <li>Пришить стропу с большими ручками тремя строчками (шаг стежка 5 мм).</li>
+              <li>Усилить наплечную зону всех 4 больших ручек заранее выкроенными накладными полосками из основной ткани размером 5 × 45 см.</li>
+            </ul>
+            <div class="pptx-photos">
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-04-img-01.jpg" alt="Этап 6 - пришитая стропа с большими ручками" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pptx-card pptx-stage-card">
+            <div class="pptx-stage-head">
+              <span class="pptx-stage-no">7</span>
+              <h3>Намётка страховочных и тяговой строп</h3>
+            </div>
+            <ul class="pptx-list">
+              <li>Приколоть булавками к полотну 3 поперечные стропы-страховки (2,20 м × 25 мм) относительно точек пересечения продольных строп (одинаковые части фастексов с одной стороны, «гнёзда» - в 15 см от края ткани).</li>
+              <li>Приколоть 1 тяговую стропу (1,40 м × 50 мм) к головной части носилок (вылет петли около 17 см).</li>
+            </ul>
+            <div class="pptx-photos">
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-04-img-02.jpg" alt="Этап 7 - приколоты страховочные и тяговая стропы" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pptx-card pptx-stage-card">
+            <div class="pptx-stage-head">
+              <span class="pptx-stage-no">8</span>
+              <h3>Притачивание страховочных и тяговой строп</h3>
+            </div>
+            <p>Пришить элементы армированными нитками (шаг стежка 5 мм):</p>
+            <ul class="pptx-list">
+              <li>3 стропы-страховки - двумя строчками;</li>
+              <li>1 тяговую стропу - тремя строчками с закруглением петли на лицевую сторону.</li>
+            </ul>
+            <div class="pptx-photos">
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-05-img-01.jpg" alt="Этап 8 - пришитые страховочные и тяговая стропы" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pptx-card pptx-stage-card">
+            <div class="pptx-stage-head">
+              <span class="pptx-stage-no">9</span>
+              <h3>Притачивание боковых строп-усилителей кромки</h3>
+            </div>
+            <p>Приложить и пришить тремя строчками 2 продольные стропы-усилители (ширина 50 мм) вдоль левой и правой боковых кромок носилок с заходом на срезанные углы.</p>
+            <div class="pptx-photos">
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-05-img-02.jpg" alt="Этап 9 - боковые стропы-усилители кромки" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pptx-card pptx-stage-card">
+            <div class="pptx-stage-head">
+              <span class="pptx-stage-no">10</span>
+              <h3>Дополнительное закрепление пересечений и контроль качества</h3>
+            </div>
+            <ul class="pptx-list">
+              <li>Прошить дополнительно все места перекрещивания силовых стропных элементов.</li>
+              <li>Проверить общие требования: не допускать наложения более 2 слоёв строп в одном месте и минимизировать количество проколов ткани иглой.</li>
+            </ul>
+            <div class="pptx-photos">
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-06-img-01.jpg" alt="Этап 10 - общий вид головной части с закреплёнными пересечениями" loading="lazy" decoding="async"></div>
+              </div>
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-06-img-02.jpg" alt="Этап 10 - крупный план закрепления пересечений" loading="lazy" decoding="async"></div>
+              </div>
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-07-img-01.jpg" alt="Этап 10 - дополнительное закрепление силовых строп" loading="lazy" decoding="async"></div>
+              </div>
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-07-img-02.jpg" alt="Этап 10 - строчки дополнительного закрепления" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pptx-card pptx-stage-card">
+            <div class="pptx-stage-head">
+              <span class="pptx-stage-no">11</span>
+              <h3>Притачивание кармана, молитвы и комплектация</h3>
+            </div>
+            <ul class="pptx-list">
+              <li>С лицевой стороны носилок пришить слева (в верхней части) накладной карман из основной ткани.</li>
+              <li>Справа вдоль края пришить ленту с текстом молитвы.</li>
+              <li>Вложить в карман распечатку с цитатами святых отцов и Александра Суворова.</li>
+            </ul>
+            <div class="pptx-photos">
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-08-img-01.jpg" alt="Этап 11 - лицевая сторона носилок" loading="lazy" decoding="async"></div>
+              </div>
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-08-img-02.jpg" alt="Этап 11 - накладной карман" loading="lazy" decoding="async"></div>
+              </div>
+              <div class="photo-card pptx-photo">
+                <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-08-img-03.jpg" alt="Этап 11 - лента с текстом молитвы" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+          </article>
+
         </div>
-        <div class="spec-block">
-          <div class="spec-val">9,10 м</div>
-          <div class="spec-cap">1 лента-стропа — продольная с большими ручками</div>
+      </section>
+
+      <section class="pptx-section">
+        <header class="pptx-section-head">
+          <h2>Чертёж с размерами</h2>
+        </header>
+
+        <div class="pptx-blueprint-grid">
+          <figure class="photo-card pptx-blueprint">
+            <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-09-img-01.jpg" alt="Чертёж - шаг 1, раскрой ткани 75 × 200 см" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Шаг 1</b>Раскрой ткани 75 × 200 см</figcaption>
+          </figure>
+
+          <figure class="photo-card pptx-blueprint">
+            <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-09-img-02.jpg" alt="Чертёж - шаг 2, малые ручки с петлями 35 см" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Шаг 2</b>Малые ручки (петля 35 см)</figcaption>
+          </figure>
+
+          <figure class="photo-card pptx-blueprint">
+            <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-09-img-03.jpg" alt="Чертёж - шаг 3, большие наплечные ручки с петлями 110 см" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Шаг 3</b>Большие ручки (наплечные; петля 110 см)</figcaption>
+          </figure>
+
+          <figure class="photo-card pptx-blueprint">
+            <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-10-img-01.jpg" alt="Чертёж - шаг 4, тяговая стропа и 3 страховки" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Шаг 4</b>Тяговая и 3 страховки</figcaption>
+          </figure>
+
+          <figure class="photo-card pptx-blueprint">
+            <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-10-img-02.jpg" alt="Чертёж - шаг 5, усилители кромки" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Шаг 5</b>Усилители кромки</figcaption>
+          </figure>
+
+          <figure class="photo-card pptx-blueprint">
+            <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-11-img-01.jpg" alt="Чертёж - шаги 6-7, прошивка пересечений, молитва и карман" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Шаги 6-7</b>Прошивка всех пересечений силовых элементов. Молитва и карман</figcaption>
+          </figure>
+
+          <figure class="photo-card pptx-blueprint">
+            <div class="ph"><img src="../assets/nosilki-2026-12-13/slide-11-img-02.jpg" alt="Чертёж - шаг 8, узел А и узел Б" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Шаг 8</b>Узел А и Узел Б (схема пересечения силовых строп)</figcaption>
+          </figure>
         </div>
-        <div class="spec-block">
-          <div class="spec-val">3 × 2,20 м</div>
-          <div class="spec-cap">ленты-стропы — поперечные страховки</div>
+      </section>
+
+      <section class="pptx-section">
+        <header class="pptx-section-head">
+          <h2>Общие указания и комментарии к изготовлению</h2>
+        </header>
+
+        <div class="pptx-note-grid">
+          <section class="pptx-card">
+            <h3 class="pptx-card-title">Общие указания к пошиву носилок</h3>
+            <ol class="pptx-numbered">
+              <li>Не допускать наложения более 2-х слоёв строп.</li>
+              <li>Минимизировать количество отверстий, оставляемых иглой.</li>
+              <li>Применять стропы шириной 5,0 и 2,5 см.</li>
+            </ol>
+          </section>
+
+          <section class="pptx-card">
+            <h3 class="pptx-card-title">Комментарии к изготовлению</h3>
+            <ol class="pptx-numbered">
+              <li>«Большие ручки» (наплечные ручки) усиливаем дополнительным материалом: полоски 5 см × 45 см - 4 штуки. Их нарезают отдельно из ткани для носилок.</li>
+              <li>Три стропы-страховки располагаем относительно пересечения строп.</li>
+              <li>Шаг стежка - 5 мм.</li>
+              <li>Стропы шириной 5,0 см прошиваем в три строчки.</li>
+              <li>Пересечения стропных элементов прошиваем дополнительно.</li>
+              <li>Точность изготовления и расположения элементов относительно друг друга - ±1 см.</li>
+              <li>Уголки 18 × 22,5 см вырезаются для лучшей фиксации головы и ног, симметрии полотна носилок.</li>
+              <li>«Гнездо» на страховке (см. шаг 4) располагается на расстоянии 15 см от края полотна. Это позволяет связать обычным узлом концы страховки при поломке любого элемента фастекса («гнездо» или «трезубец»), а также облегчает дальнейший ремонт.</li>
+              <li>Одинаковые элементы фастекса располагать с одной стороны для единообразия.</li>
+              <li>В карман носилок вкладываем цитаты святых отцов и Александра Суворова.</li>
+            </ol>
+          </section>
         </div>
-        <div class="spec-block">
-          <div class="spec-val">1,40 м</div>
-          <div class="spec-cap">1 лента-стропа — тяговая с ручкой</div>
-        </div>
-      </div>
+      </section>
+
     </div>
-
-    <div class="content-block">
-      <h2>Пошив тактических носилок: 10 этапов</h2>
-      <div class="photo-grid">
-
-        <div class="photo-card">
-          <div class="ph"><picture><source media="(max-width: 820px)" srcset="../assets/nosilki/nosilki-01-v.jpg"><img src="../assets/nosilki/nosilki-01.jpg" alt="Этап 1 — раскрой ткани" loading="lazy"></picture></div>
-          <div class="cap"><b>Этап 1</b>Раскроить ткань, отрезать уголки</div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph"><picture><source media="(max-width: 820px)" srcset="../assets/nosilki/nosilki-02-v.jpg"><img src="../assets/nosilki/nosilki-02.jpg" alt="Этап 2 — приколка продольной стропы с маленькими ручками" loading="lazy"></picture></div>
-          <div class="cap"><b>Этап 2</b>Приколоть булавками продольную стропу с «маленькими ручками» (6 штук по 35 см)</div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph"><img src="../assets/nosilki/nosilki-03.jpg" alt="Этап 3 — пришивание стропы с закруглением маленьких ручек" loading="lazy"></div>
-          <div class="cap"><b>Этап 3</b>Пришить стропу тремя строчками с закруглением «маленьких ручек» налицо</div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph"><picture><source media="(max-width: 820px)" srcset="../assets/nosilki/nosilki-04-v.jpg"><img src="../assets/nosilki/nosilki-04.jpg" alt="Этап 4 — приколка продольной стропы с большими ручками" loading="lazy"></picture></div>
-          <div class="cap"><b>Этап 4</b>Приколоть булавками продольную стропу с «большими ручками» (4 штуки по 110 см)</div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph"><picture><source media="(max-width: 820px)" srcset="../assets/nosilki/nosilki-05-v.jpg"><img src="../assets/nosilki/nosilki-05.jpg" alt="Этап 5 — пришивание стропы с большими ручками" loading="lazy"></picture></div>
-          <div class="cap"><b>Этап 5</b>Пришить тремя строчками стропу с «большими ручками» и усилить их накладными полосками (наплечными ручками)</div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph"><picture><source media="(max-width: 820px)" srcset="../assets/nosilki/nosilki-06-v.jpg"><img src="../assets/nosilki/nosilki-06.jpg" alt="Этап 6 — приколка строп-страховок и тяговой стропы" loading="lazy"></picture></div>
-          <div class="cap"><b>Этап 6</b>Приколоть 3 стропы-страховки (одинаковые элементы фастекса расположить с одной стороны для единообразия) и 1 стропу-тяговую к головной части носилок</div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph empty">✂</div>
-          <div class="cap"><b>Этап 7</b>Пришить 3 стропы-страховки двумя строчками и 1 стропу-тяговую тремя строчками и закруглить её налицо</div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph empty">✂</div>
-          <div class="cap"><b>Этап 8</b>Пришить тремя строчками 2 продольные стропы-усилители по боковым сторонам носилок</div>
-        </div>
-
-        <div class="photo-card">
-          <div class="multi two">
-            <img src="../assets/nosilki/nosilki-07.jpg" alt="Этап 9 — дополнительная прошивка пересечений строп, фото 1" loading="lazy">
-            <img src="../assets/nosilki/nosilki-08.jpg" alt="Этап 9 — дополнительная прошивка пересечений строп, фото 2" loading="lazy">
-          </div>
-          <div class="cap"><b>Этап 9</b>Пересечения стропных элементов прошиваем дополнительно (то есть ещё раз закрепляем места перекрещивания строп)</div>
-        </div>
-
-        <div class="photo-card full">
-          <div class="multi">
-            <picture><source media="(max-width: 820px)" srcset="../assets/nosilki/nosilki-09-v.jpg"><img src="../assets/nosilki/nosilki-09.jpg" alt="Этап 10 — карман и молитва на лицевой стороне, фото 1" loading="lazy"></picture>
-            <img src="../assets/nosilki/nosilki-10.jpg" alt="Этап 10 — карман и молитва на лицевой стороне, фото 2" loading="lazy">
-            <img src="../assets/nosilki/nosilki-11.jpg" alt="Этап 10 — карман и молитва на лицевой стороне, фото 3" loading="lazy">
-          </div>
-          <div class="cap"><b>Этап 10</b>Пришить слева карман, справа — молитву на лицевой стороне носилок</div>
-        </div>
-
-      </div>
-    </div>
-
-    <div class="duo-grid">
-    <div class="content-block">
-      <h2>Общие указания к пошиву носилок</h2>
-      <ul>
-        <li>Не допускать наложения более 2-х слоёв строп.</li>
-        <li>Минимизировать количество отверстий, оставляемых иглой.</li>
-        <li>Применять стропы шириной 5,0 и 2,5 см.</li>
-      </ul>
-    </div>
-
-    <div class="content-block">
-      <h2>Комментарии к изготовлению</h2>
-      <ul>
-        <li>«Большие ручки» (наплечные ручки) усиливаем дополнительным материалом (полоски 5 см × 45 см — 4 штуки, нарезаются отдельно из ткани для носилок).</li>
-        <li>Три стропы-страховки располагаем относительно пересечения строп.</li>
-        <li>Шаг стежка — 5 мм.</li>
-        <li>Стропы шириной 5,0 см прошиваем в три строчки.</li>
-        <li>Пересечения стропных элементов прошиваем дополнительно.</li>
-        <li>Точность изготовления и расположения элементов относительно друг друга — ±1 см.</li>
-        <li>Уголки 18 × 22,5 см вырезаются для лучшей фиксации головы и ног, симметрии полотна носилок.</li>
-        <li>«Гнездо» на страховке (см. 4 шаг) располагается на расстоянии 15 см от края полотна, чтобы иметь возможность связать обычным узлом концы страховки при поломке любого из элементов фастекса («гнездо» или «трезубец»), а также для возможности дальнейшей починки страховки.</li>
-        <li>Одинаковые элементы фастекса располагать с одной стороны для единообразия.</li>
-        <li>В карман носилок вкладываем цитаты святых отцов и Александра Суворова.</li>
-      </ul>
-    </div>
-    </div>
-
-    <div class="content-block">
-      <h2>Чертёж с размерами: 8 шагов</h2>
-      <div class="photo-grid wide">
-
-        <div class="photo-card">
-          <div class="ph"><img src="../assets/nosilki/nosilki-12.jpg" alt="Шаг 1" loading="lazy"></div>
-          <div class="cap"><b>Шаг 1</b></div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph"><img src="../assets/nosilki/nosilki-13.jpg" alt="Шаг 2" loading="lazy"></div>
-          <div class="cap"><b>Шаг 2</b></div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph"><img src="../assets/nosilki/nosilki-14.jpg" alt="Шаг 3" loading="lazy"></div>
-          <div class="cap"><b>Шаг 3</b></div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph"><img src="../assets/nosilki/nosilki-15.jpg" alt="Шаг 4" loading="lazy"></div>
-          <div class="cap"><b>Шаг 4</b></div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph"><img src="../assets/nosilki/nosilki-16.jpg" alt="Шаг 5" loading="lazy"></div>
-          <div class="cap"><b>Шаг 5</b></div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph"><img src="../assets/nosilki/nosilki-17.jpg" alt="Шаги 6–7" loading="lazy"></div>
-          <div class="cap"><b>Шаги 6–7</b></div>
-        </div>
-
-        <div class="photo-card">
-          <div class="ph"><img src="../assets/nosilki/nosilki-18.jpg" alt="Шаг 8" loading="lazy"></div>
-          <div class="cap"><b>Шаг 8</b></div>
-        </div>
-
-      </div>
-    </div>
-
   </main>
 </div>
 

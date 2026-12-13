@@ -8,6 +8,40 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .dir-subnav {
+      width: 100%;
+      margin: 0 0 18px;
+      border-top: 1px solid #E3E7EF;
+      text-align: left;
+    }
+
+    .dir-subnav a {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 4px;
+      border-bottom: 1px solid #E3E7EF;
+      font-size: .92rem;
+      line-height: 1.35;
+      color: var(--ink);
+      text-decoration: none;
+      transition: background .15s ease, padding-left .15s ease;
+    }
+
+    .dir-subnav a::after {
+      content: '→';
+      color: var(--gold);
+      font-weight: 700;
+      flex: 0 0 auto;
+    }
+
+    .dir-subnav a:hover {
+      background: rgba(46, 58, 82, .06);
+      padding-left: 9px;
+    }
+  </style>
 </head>
 <body>
 
@@ -71,6 +105,12 @@
           <div class="dir-card-body">
             <h3>Пошивочная мастерская</h3>
             <p>Тактические носилки для переноски раненых, сбросники (подсумки), тактические коврики. Пошаговые инструкции по изготовлению.</p>
+            <nav class="dir-subnav">
+              <a href="directions/sewing-nosilki.html">Тактические (эвакуационные) носилки</a>
+              <a href="directions/sewing-sumki.html">Сумки для тактических носилок</a>
+              <a href="directions/sewing-podsumok.html">Сбросники (подсумки)</a>
+              <a href="directions/sewing-kovriki.html">Тактические коврики</a>
+            </nav>
             <a class="btn btn-small" href="directions/sewing.html">Перейти к направлению</a>
           </div>
         </div>
